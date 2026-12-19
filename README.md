@@ -18,5 +18,5 @@ A Flutter application for managing contacts.
 ### Installation
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/contacts_manager.git
+   git clone https://github.com/kanhaiyasoni2005-wq/contact_manager.git
 
