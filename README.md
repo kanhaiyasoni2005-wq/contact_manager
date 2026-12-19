@@ -1,22 +1,13 @@
 # Contacts Manager
 
-A Flutter application for managing contacts.
+A Flutter contacts project in progress. The intended workflow is to add, edit, delete and search contacts, keep a local copy for offline use, and sync with an API when connected.
 
-## Features
-- Add, edit, and delete contacts.
-- Search for contacts.
-- cntact sync using api.
-- Store contacts locally using SQLite.
-- Responsive design for mobile and web.
+## Planned behavior
 
-## Getting Started
+- Store contact details such as name, phone number, email and city locally.
+- Show contacts and search results without requiring a network connection.
+- Save edits locally first and sync them after connectivity returns.
 
-### Prerequisites
-- Flutter SDK
-- Dart SDK
+## Repository status
 
-### Installation
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/kanhaiyasoni2005-wq/contact_manager.git
-
+This branch currently contains the project README, but the Flutter source and `pubspec.yaml` are not available here yet. The feature list describes the project goals, not a runnable build in this checkout. Setup, test commands and implementation notes should be added alongside the source.
